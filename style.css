@@ -1,0 +1,17 @@
+body{
+    background-color: black;
+}
+h1{
+    color: transparent;
+    font-size: 66px;
+    background-image: url(./lowe.webp);
+    background-clip: text;
+    text-align: center;
+}
+h2{
+    color: transparent;
+font-size: 77px;
+background-image: url(./2.webp);
+background-clip: text;
+text-align: center;
+}
